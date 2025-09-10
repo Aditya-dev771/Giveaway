@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Based Voxel Punks Giveaway</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Based Voxel Punks NFT Giveaway</h1>
+        <p>Day 1 of 5 - One BVP NFT to be won!</p>
+    </header>
+
+    <section class="rules">
+        <h2>Giveaway Rules</h2>
+        <ul>
+            <li>Follow @iqrNFT and @VPverse on X.</li>
+            <li>Like and retweet the giveaway post: <a href="https://x.com/iqrNFT/status/1965482587259908120" target="_blank">Click here</a>.</li>
+            <li>Comment "Based Voxel Punks" on the post.</li>
+            <li>Submit your X handle below to enter.</li>
+        </ul>
+    </section>
+
+    <section class="entry-form">
+        <h2>Enter the Giveaway</h2>
+        <form id="entryForm">
+            <label for="xHandle">Your X Handle (e.g., @username):</label>
+            <input type="text" id="xHandle" name="xHandle" required>
+            <button type="submit">Submit Entry</button>
+        </form>
+        <p id="entryMessage"></p>
+        <ul id="participantsList"></ul>
+    </section>
+
+    <section class="winner-section">
+        <h2>Winner Announcement</h2>
+        <p>Winner will be selected by Grok in 24 hours!</p>
+        <p id="winnerDisplay"></p>
+        <button id="pickWinner">Pick Winner Now (for testing)</button>
+        <p id="timer">Time remaining: Loading...</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
